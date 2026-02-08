@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">PA Temp Conversion</string>
+    <string name="txtTitle">Sean Durre - Temperature Conversion</string>
+    <string name="txtTemphint">Insert temperature here</string>
+    <string name="radFtoC">Convert Farenheit to Celcius</string>
+    <string name="radCtoF">Convert Celcius to Farenheit</string>
+    <string name="buttonTxt">Convert temperature</string>
+</resources>
